@@ -7,7 +7,7 @@ name = "moshuan"
 version = "0.1.0"
 description = "把 127.0.0.1 闩上：本地服务的会话、CSRF、DNS rebinding 与 SSRF 防护"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [{ name = "oobitoooo" }]
 keywords = [
