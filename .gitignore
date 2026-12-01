@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# 令牌文件绝不能进仓库
+*.token
+.moshuan.token
+moshuan.token
+
+.idea/
+.vscode/
+.DS_Store
