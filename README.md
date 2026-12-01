@@ -1,5 +1,9 @@
 # moshuan（墨闩）
 
+[![tests](https://github.com/oobitoooo/moshuan/actions/workflows/test.yml/badge.svg)](https://github.com/oobitoooo/moshuan/actions/workflows/test.yml)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![python](https://img.shields.io/badge/python-3.9%2B-blue)
+
 > 把 `127.0.0.1` 闩上。
 
 本地服务默认是裸奔的。
